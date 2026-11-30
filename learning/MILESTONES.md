@@ -249,12 +249,12 @@ Dependencies refer to earlier milestone IDs. Sources distinguish **WM** foundati
 - **Understanding target:** Explain the conserved hidden offset, the common transcript subdistribution for two separated frequencies, and its nonzero minimax-risk lower bound under adaptive probe-side protocols.
 - **Dependencies and story role:** M07–M08, M22 and M24; establishes the boundary that the calibrated local theorem does not cross.
 - **Conceptual connection:** Local response inversion and global parameter identification are distinct tasks even when the bath state is known initially.
-- **Sources:** WM §§2.1–2.2 as estimation background; [Global ambiguity, §§1–4](../science/global_ambiguity.md#1-model); [Model, §5](../science/model_and_results.md#5-global-identification-can-fail).
+- **Sources:** WM §§2.1–2.2 as estimation background; [Global ambiguity, §§1–4](../science/global_ambiguity.md#1-model); [Model, §5](../science/model_and_results.md#5-global-identification-can-fail); [Shared record in the exchange converse](../science/exchange-and-hidden-shift.md#matching-collision-penalty-across-the-alias).
 
 ### M30 — The complete contribution and its limits
 
 - **Central question:** What does the combined construction establish about sensing with finite persistent memory?
-- **Understanding target:** Connect the signal-preserving recovery, invisible noiseless factors, absorption-weighted concentration, local estimator and finite control schedule; distinguish inherited ingredients, the combined guarantee, the native subclass and the global obstruction.
+- **Understanding target:** Connect the signal-preserving recovery, invisible noiseless factors, absorption-weighted concentration, local estimator and finite control schedule; distinguish inherited ingredients, the combined guarantee, the native subclass and the global obstruction. Compare the collision budget and the exact herald in the separately supplied exchange interface.
 - **Dependencies and story role:** M13–M29; synthesizes the entire scientific narrative and its physical meaning.
 - **Conceptual connection:** Finite memory need not be erased for calibrated sensing, but that conclusion retains its known-model, ideal-control, local-identifiability and resource assumptions. Fixed-rate general control and plain prepare-and-measure universality remain outside the established result.
-- **Sources:** [Model, §§3–6](../science/model_and_results.md#3-general-local-precision-theorem); [Statistics, §6](../science/finite_memory_statistics.md#6-what-the-theorem-establishes); [Control, §9](../science/control_and_resources.md#9-what-is-and-is-not-established); [Related work](../references/related_work.md).
+- **Sources:** [Model, §§3–6](../science/model_and_results.md#3-general-local-precision-theorem); [Statistics, §6](../science/finite_memory_statistics.md#6-what-the-theorem-establishes); [Control, §9](../science/control_and_resources.md#9-what-is-and-is-not-established); [Related work](../references/related_work.md); WM §§1.3–1.4 and 2.4; [Exchange extension](../science/exchange-and-hidden-shift.md).

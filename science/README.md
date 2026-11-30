@@ -10,7 +10,8 @@ The probe is repeatedly prepared and measured, while the same inaccessible envir
 | [Control and resources](control_and_resources.md) | How does conditional recovery preserve the signal, and how many finite recoveries are sufficient? |
 | [Finite-memory statistics](finite_memory_statistics.md) | Why can nonergodic quantum memory leave only finitely many observable stationary responses, and how does that yield a uniform finite-sample risk bound? |
 | [Examples](examples.md) | How do the construction and correlations appear in a noncommuting qubit bath, including a dissipative model? |
-| [Global ambiguity](global_ambiguity.md) | Why can a wide frequency interval remain unidentifiable under every accessible control strategy? |
+| [Global ambiguity](global_ambiguity.md) | Why can a wide frequency interval remain unidentifiable under the original probe-only access? |
+| [Exchange and the hidden shift](exchange-and-hidden-shift.md) | How many separately callable exchange contacts remove the conserved-sector ambiguity? |
 
 ## How the proofs fit together
 

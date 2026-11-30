@@ -45,6 +45,9 @@ python3 verification/check_control_normal_form.py --output /tmp/control_checks.j
 | Transient absorption | Harmonic effects and weighted moments versus an analytic geometric-transient formula | Checks the treatment of an entirely transient initial state without dividing by sector weights |
 | Generic recovery | Direct full-system generator/recovery/decoding versus the derived GKLS blocks | Checks the control normal form beyond native dephasing |
 | Three-level probe recovery | Independently chosen branch complement bases, code fixation and the incorrect common-basis countercheck | Tests the basis dependence that a qubit-only example could conceal |
+| Retained-bath exchange | Full joint matrix evolution versus blind wrong-sector contraction, rank-one flip heralds, the sign-averaged channel on a reference, and the corrected Ramsey quadrature | Checks the identities in the [exchange extension](../science/exchange-and-hidden-shift.md) |
+
+The exchange checks also run directly with `python3 verification/check_exchange.py` and print their case counts.
 
 The programs use fixed seeds. The estimator receives the classical record and model calibration; it is not supplied the unknown bath state or conserved-sector label. Distinct simulated runs are initialized separately to estimate ensemble risk, while the environment remains unreset throughout each run.
 

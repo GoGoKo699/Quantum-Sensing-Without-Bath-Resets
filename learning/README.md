@@ -23,7 +23,7 @@ The central physical distinction runs through the route. Preparing a new probe l
 - For the physical mechanism, follow [Control and resources](../science/control_and_resources.md) alongside the relevant anchor sections.
 - For the statistical argument, follow [Finite-memory statistics](../science/finite_memory_statistics.md), using M18–M24 to connect its structural and estimation steps.
 - For concrete memory effects, study the [unitary and dissipative examples](../science/examples.md) and their [verification guide](../verification/README.md).
-- For the limit of local calibration, read the [global ambiguity example](../science/global_ambiguity.md).
+- For the limit of local calibration, read the [global ambiguity example](../science/global_ambiguity.md). Then use M29–M30 to compare the [switchable-exchange extension](../science/exchange-and-hidden-shift.md), including the contact budget and the effect of keeping a probe readout.
 
 The conclusion retains its physical assumptions: the joint generator is known, the unknown signal acts only on the probe, the calibration interval is local, and the general recovery construction uses ideal controls whose sufficient count grows cubically with the record length. Models already in the required logical form have a fixed-cadence route. These distinctions are part of understanding the result.
 

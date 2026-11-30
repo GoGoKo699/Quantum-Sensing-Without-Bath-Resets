@@ -45,6 +45,10 @@ Start with the [scientific overview](science/README.md), or follow the proof in 
 
 The [related-work account](references/related_work.md) and [bibliography](references/references.bib) identify the sources and the limits of the comparison.
 
+## Sister project
+
+[Quantum-Collision-Memory-Readout](https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout) uses probe flips to identify a hidden bath channel. The [shared exchange result](science/exchange-and-hidden-shift.md) applies that preparation to this project's conserved-shift example. With separately callable partial-SWAP contacts of transfer probability at least $`p`$ and unknown angle signs, a logarithmic collision budget for fixed $`0\lt p\lt1`$ is sufficient and necessary for uniform $`O(1/N)`$ risk across the alias. In weak exchange the budget scales as $`p^{-1}\log N`$.
+
 ## Learn the project
 
 The learning route uses **Wiseman and Milburn, _Quantum Measurement and Control_ (2010)** as its single educational anchor. Start with the [learning overview](learning/README.md), then use the [source-to-project bridge](learning/ANCHOR.md) and [30-milestone map](learning/MILESTONES.md). The map moves from measurement and open-system foundations through the construction, correlated-record proof, finite-control cost, and global identifiability boundary.

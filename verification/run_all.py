@@ -23,6 +23,8 @@ def main() -> None:
         ("finite-memory instrument, moments, and estimator", sensing),
         ("three-level probe conditional recovery", [sys.executable,
          str(root / "verification/check_control_normal_form.py")]),
+        ("retained-bath exchange, heralds, and Ramsey response", [sys.executable,
+         str(root / "verification/check_exchange.py")]),
     ]
     for name, command in commands:
         result = subprocess.run(command, cwd=root, text=True, capture_output=True)
