@@ -32,7 +32,7 @@ For an estimator $`x`$, the mean of its two squared errors at $`c-g,c+g`$ is $`(
 \frac{g^2}{2}(1-p)^K.
 ```
 
-The random signs are a distribution over admissible deterministic schedules, so the bound applies to the worst-case guarantee. For $`0<p<1`$, the collision budget for a uniform $`O(1/N)`$ risk across the alias has order $`\log N/[-\log(1-p)]`$ as $`N`$ grows. In weak exchange this is order $`p^{-1}\log N`$. One blind contact suffices at $`p=1`$. The original obstruction persists with the original access. The change is the separately supplied exchange, which changes the conserved sector before sensing while the parameter still acts only on the probe.
+The random signs are a distribution over admissible deterministic schedules, so the bound applies to the worst-case guarantee. For $`0\lt p\lt1`$, the collision budget for a uniform $`O(1/N)`$ risk across the alias has order $`\log N/[-\log(1-p)]`$ as $`N`$ grows. In weak exchange this is order $`p^{-1}\log N`$. One blind contact suffices at $`p=1`$. The original obstruction persists with the original access. The change is the separately supplied exchange, which changes the conserved sector before sensing while the parameter still acts only on the probe.
 
 ## Attribution
 

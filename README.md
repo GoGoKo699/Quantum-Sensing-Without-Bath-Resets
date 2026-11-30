@@ -47,7 +47,7 @@ The [related-work account](references/related_work.md) and [bibliography](refere
 
 ## Sister project
 
-[Quantum-Collision-Memory-Readout](https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout) uses probe flips to identify a hidden bath channel. The [shared exchange result](science/exchange-and-hidden-shift.md) applies that preparation to this project's conserved-shift example. With separately callable partial-SWAP contacts of transfer probability at least $`p`$ and unknown angle signs, a logarithmic collision budget for fixed $`0<p<1`$ is sufficient and necessary for uniform $`O(1/N)`$ risk across the alias. In weak exchange the budget scales as $`p^{-1}\log N`$.
+[Quantum-Collision-Memory-Readout](https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout) uses probe flips to identify a hidden bath channel. The [shared exchange result](science/exchange-and-hidden-shift.md) applies that preparation to this project's conserved-shift example. With separately callable partial-SWAP contacts of transfer probability at least $`p`$ and unknown angle signs, a logarithmic collision budget for fixed $`0\lt p\lt1`$ is sufficient and necessary for uniform $`O(1/N)`$ risk across the alias. In weak exchange the budget scales as $`p^{-1}\log N`$.
 
 ## Learn the project
 

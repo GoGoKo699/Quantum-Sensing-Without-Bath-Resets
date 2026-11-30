@@ -113,7 +113,7 @@ The stationary-sector decomposition used here is standard finite-dimensional cha
 
 ### Lemma 2 — convergence to the stationary projection
 
-There is a completely positive, trace-preserving projection $`\Pi`$ and constants $`M<\infty`$, $`0<q<1`$ such that
+There is a completely positive, trace-preserving projection $`\Pi`$ and constants $`M<\infty`$, $`0\lt q\lt1`$ such that
 
 ```math
 \Pi=\lim_{n\to\infty}\mathcal S^n,
@@ -392,7 +392,7 @@ C_{\rm stat}
 Here $`s`$ is the number of central recurrent blocks and $`M,q`$ are from Lemma 2.
 
 **Proof.**
-For $`1\le i<k\le N`$, summing the instrument expression over all unretained outcomes gives
+For $`1\le i\lt k\le N`$, summing the instrument expression over all unretained outcomes gives
 
 ```math
 \begin{aligned}
