@@ -46,6 +46,10 @@ These results already explain why a finite quantum trajectory may have a mixture
 
 The author's [Noise-Rate-Activated-Sensing](https://github.com/GoGoKo699/Noise-Rate-Activated-Sensing/blob/e4c8a7d4f15c3b35dda1507caf7e411502b9b100/science/microscopic_global_precision.md) and [Markovian-Resolution-Limit](https://github.com/GoGoKo699/Markovian-Resolution-Limit/blob/b4af5cfb7a86165f29d9cf1e9adcb74f5fe91a8b/science/global_contact_precision.md) investigate fresh collision partners and the role of control/contact resources. Their microscopic preparation resets the noise partner for each collision. The present task reuses one finite hidden environment and retains the resulting correlations. The common resource-accounting concerns do not identify these statistical experiments.
 
+## Exchange and the hidden frequency shift
+
+[Ziman et al., *Diluting quantum information*](https://doi.org/10.1103/PhysRevA.65.042105) establish relaxation to a fixed state under repeated partial-SWAP contacts with equally prepared qubits. [Volya and Mishra, Section II.E](https://doi.org/10.1109/TQE.2024.3358193) show that an orthogonal ancilla outcome certifies state preparation in their exchange-based protocol. The [exchange extension](../science/exchange-and-hidden-shift.md) uses these mechanisms to bound the cost of resolving the conserved hidden shift, with a matching lower bound when exchange angles can have unobserved signs. [Quantum-Collision-Memory-Readout](https://github.com/GoGoKo699/Quantum-Collision-Memory-Readout) uses the same rank-one flip mechanism to supply a known input to the bath channel.
+
 ## Scope of the comparison
 
 The cited exact models and proof dependencies determine the comparison. This is a bounded primary-literature review through 3 November 2026, not a certification of priority. The full mathematical argument required for the claimed risk bound is included in the scientific files. The local calibration interval, the general protocol's growing recovery rate, the known-generator assumption, and the distinction from the no-intermediate-recovery conjecture remain part of the result.

@@ -22,6 +22,7 @@ The initial environment state is arbitrary and unknown. The model matrices are k
 - [Control and resources](science/control_and_resources.md): Tagged recovery, logical dephasing, finite-channel approximation and complete-record risk transfer.
 - [Finite-memory statistics](science/finite_memory_statistics.md): Stationary algebra, invisible noiseless factors, harmonic absorption, correlated-score variance and explicit local estimator.
 - [Global ambiguity](science/global_ambiguity.md): A conserved hidden offset prevents wide-interval identification even under adaptive accessible controls.
+- [Exchange and the hidden shift](science/exchange-and-hidden-shift.md): Separately supplied partial-SWAP contacts remove the ambiguity with matching upper and lower collision budgets. The recorded version certifies the sector at a stopping time.
 
 ## Reproduce and interpret the finite checks
 

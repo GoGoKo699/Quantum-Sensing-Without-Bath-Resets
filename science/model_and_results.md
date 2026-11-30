@@ -156,7 +156,7 @@ The local calibration promise cannot be removed throughout the model class. A st
 P_\omega=\frac12Q_{\omega+g}+\frac12Q_{\omega-g}.
 ```
 
-The two parameter values $`-g`$ and $`+g`$ share the same subdistribution $`Q_0/2`$ for every duration and every allowed control strategy. Their minimax squared risk is at least $`g^2/2`$. The [global ambiguity proof](global_ambiguity.md) includes arbitrary probe-only adaptive controls and auxiliaries.
+The two parameter values $`-g`$ and $`+g`$ share the same subdistribution $`Q_0/2`$ for every duration and every allowed control strategy. Their minimax squared risk is at least $`g^2/2`$. The [global ambiguity proof](global_ambiguity.md) includes arbitrary probe-only adaptive controls and auxiliaries. The [exchange extension](exchange-and-hidden-shift.md) counts the additional contacts needed when switchable partial-SWAP access is supplied for the unitary hidden-shift example.
 
 The obstruction concerns unrestricted global consistency. It coexists with the local guarantee, because a calibrated interval can separate aliases. It also shows why an information-rate calculation at one parameter value is insufficient to establish global estimation.
 
